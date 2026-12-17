@@ -35,7 +35,7 @@
     "terser": "^5.23.0"
   },
   "devDependencies": {
-    "@capacitor/cli": "^5.5.1",
+    "@capacitor/cli": "^9.2.0",
     "@testing-library/jest-dom": "^5.16.5",
     "@testing-library/react": "^14.0.0",
     "@testing-library/user-event": "^14.4.3",
